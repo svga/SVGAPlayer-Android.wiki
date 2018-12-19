@@ -7,7 +7,7 @@ You can download a sample file from [SVGA-Samples](https://github.com/yyued/SVGA
 
 ## Step
 
-### Load animation as usual.
+### Load animation as usual
 
 ```java
 // Setup a SVGAImageView by yourself.
@@ -28,7 +28,7 @@ try {
 }
 ```
 
-### Setup replacing Bitmap.
+### Setup text
 
 ```java
 try {
