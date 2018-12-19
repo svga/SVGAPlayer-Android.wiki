@@ -78,3 +78,34 @@ Trigger while animation repeat.
 
 #### onStep(frame: `Int`, percentage: `Double`)
 Trigger after animation play to specific frame.
+
+### SVGAVideoEntity
+
+#### antiAlias: `Boolean`
+Defaults to `true`, render animation without alias.
+
+#### videoSize: `SVGARect` *`readonly`*
+Returns video width and height.
+
+### SVGADynamicEntity
+
+#### setHidden(value: `Boolean`, forKey: `String`)
+Dynamic hidden an element.
+
+#### setDynamicImage(bitmap: `Bitmap`, forKey: `String`)
+Dynamic replace an element with a Bitmap.
+
+#### setDynamicImage(url: `String`, forKey: `String`)
+Dynamic replace an element with a network Bitmap.
+
+#### setDynamicText(text: `String`, textPaint: `TextPaint`, forKey: `String`)
+Add text above an element.
+
+#### setDynamicText(layoutText: `StaticLayout`, forKey: `String`)
+Add text via `StaticLayout` above an element.
+
+#### setDynamicDrawer(drawer: (canvas: `Canvas`, frameIndex: `Int`) -> `Boolean`, forKey: `String`)
+Draw on element.
+
+#### clearDynamicObjects()
+Reset all dynamic object.
