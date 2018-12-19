@@ -1,4 +1,7 @@
 Welcome to the SVGAPlayer-Android wiki!
 
-## Wiki Index
-[APIs](./apis)
+## English
+[APIs](./APIs)
+
+## 简体中文
+[APIs](./APIs)
