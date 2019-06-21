@@ -112,7 +112,8 @@ Defaults to `true`, render animation without alias.
 通过 `imageKey` 将某元素动效动态隐藏。
 
 #### setDynamicImage(bitmap: `Bitmap`, forKey: `String`)
-Dynamic replace an element with a Bitmap.
+通过 `imageKey` 将某元素动效动态替换成 `URL` 链接的 `Bitmap`，
+`URL` 对应的内容会自动下载缓存。
 
 #### setDynamicImage(url: `String`, forKey: `String`)
 通过 `imageKey` 将某元素动效动态替换成 `image` 对应的 `Bitmap`。
