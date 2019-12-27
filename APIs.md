@@ -54,7 +54,7 @@ Render specific percentage frame, the `percentage` value should from `0.0` to `1
 ### SVGAParser
 
 #### sharePerser: `SVGAParser`
-shareParser should be init(context) in Application or other Activity.
+ShareParser should be `init(context)` in Application or other Activity.
 
 #### fileDownloader: `FileDownloader`
 Assign a `fileDownloader` to load resource from assets and network. You may extends it, and implement your downloader.
