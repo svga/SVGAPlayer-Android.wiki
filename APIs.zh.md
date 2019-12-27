@@ -71,6 +71,9 @@ SVGA Player 是一个动效播放 SDK。
 
 ### SVGAParser
 
+#### sharePerser: `SVGAParser`
+必须在使用 `SVGAParser` 单例前初始化。
+
 #### fileDownloader: `FileDownloader`
 Assign a `fileDownloader` to load resource from assets and network. You may extends it, and implement your downloader.
 
